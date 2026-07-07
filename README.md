@@ -1,4 +1,4 @@
-# Cuphead Multiplayer Mod
+# Cuphead UNITED
 
 ## A multiplayer mod for Cuphead that allows two or more players to play together over a network. The mod synchronizes player movement, combat, bosses, enemies, projectiles, and level progression to provide a cooperative online experience while staying as close as possible to the original gameplay.
 
